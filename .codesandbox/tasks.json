@@ -1,0 +1,23 @@
+{
+  "$schema": "https://codesandbox.io/schemas/tasks.json",
+  "setupTasks": [
+    {
+      "name": "Install Dependencies",
+      "command": "npm install"
+    }
+  ],
+  "tasks": {
+    "dev": {
+      "name": "Expo Web",
+      "command": "npx expo start --web --port 8081",
+      "runAtStart": true,
+      "preview": {
+        "port": 8081
+      }
+    },
+    "test": {
+      "name": "Run Tests",
+      "command": "npm test"
+    }
+  }
+}
