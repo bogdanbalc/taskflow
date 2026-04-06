@@ -1,7 +1,7 @@
-# TaskFlow — Live Coding Session
+# TaskFlow - Live Coding Session
 
 This is the TaskFlow codebase. Take a few minutes to get oriented, then work
-through the two tickets below. Treat this like any other working day — ask
+through the two tickets below. Treat this like any other working day. Ask
 questions if something is unclear, think out loud, and use whatever tools you
 normally would.
 
@@ -21,19 +21,19 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 
 ## Codebase Overview
 
-| Layer | Location |
-|---|---|
-| Screens (Expo Router) | `app/` |
-| Shared types | `src/types/index.ts` |
-| Business logic / utils | `src/utils/` |
-| Data hooks (React Query) | `src/hooks/` |
-| Local state (Zustand) | `src/store/` |
-| Components | `src/components/` |
-| Mock API | `src/services/api.ts` |
+| Layer                    | Location              |
+| ------------------------ | --------------------- |
+| Screens (Expo Router)    | `app/`                |
+| Shared types             | `src/types/index.ts`  |
+| Business logic / utils   | `src/utils/`          |
+| Data hooks (React Query) | `src/hooks/`          |
+| Local state (Zustand)    | `src/store/`          |
+| Components               | `src/components/`     |
+| Mock API                 | `src/services/api.ts` |
 
 ---
 
-## Ticket 1 — Bug · TF-204
+## Ticket 1 - Bug · TF-204
 
 **Reported by:** Sandra (QA)
 **Severity:** High
@@ -54,7 +54,7 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 >
 > **Notes**
 > The "All" filter works fine. "Completed" and "Archived" filters seem to have
-> the same problem — each one shows everything *except* the tasks you would expect.
+> the same problem, each one shows everything *except* the tasks you would expect.
 > Looks like the filter logic might be inverted somewhere.
 >
 > Tested on iPhone 15 Pro (iOS 17.2) and Pixel 7 (Android 14). Same behaviour
@@ -62,7 +62,7 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 
 **Technical directions**
 
-- Run the test suite first — there is at least one failing test that is directly
+- Run the test suite first. There is at least one failing test that is directly
   related to this bug and should point you in the right direction
 - The fix is small, but make sure you understand the full data flow before
   changing anything
@@ -70,7 +70,7 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 
 ---
 
-## Ticket 2 — Feature · TF-187
+## Ticket 2 - Feature · TF-187
 
 **Written by:** Mihai (BA)
 **Priority:** Medium
@@ -93,12 +93,12 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 >
 > - A task can be assigned one of three priority levels: **Low**, **Medium**,
 >   or **High**.
-> - Priority is optional — existing tasks without a priority should continue
+> - Priority is optional, existing tasks without a priority should continue
 >   to work normally.
 > - The priority level is visible on the task card in the list view, so the
 >   user does not have to open the task to see it.
 > - The styling should make it easy to distinguish between the three levels at
->   a glance (e.g. colour or label — exact design TBD with the designer, use
+>   a glance (e.g. colour or label; exact design TBD with the designer, use
 >   your own judgement for now).
 >
 > **Out of scope for this ticket**
@@ -114,7 +114,7 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 
 **Technical directions**
 
-- No need to build a create-task form — seed a few tasks with different priority
+- No need to build a create-task form. Seed a few tasks with different priority
   values directly in the mock API so you have something to work with right away
 - Priority is optional, so make sure the type reflects that and existing code
   does not need to be touched beyond the type definition
@@ -126,7 +126,7 @@ Requires Node 20+. Use Expo Go or an iOS/Android simulator.
 
 ## What We Are Looking For
 
-There is no trick here — we want to see how you normally work. That includes
+There is no trick here, we want to see how you normally work. That includes
 how you read unfamiliar code, how you approach a bug, how you structure a
 change, and how you communicate along the way.
 
